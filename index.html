@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시인과 OB - 피드</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">📚 시인과 OB</h1>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">피드</a>
+                <a href="calendar.html" class="nav-link">달력</a>
+                <a href="#" class="nav-link" id="logoutBtn">로그아웃</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="user-info">
+            <span id="welcomeMsg"></span>
+        </div>
+
+        <div class="post-form-container">
+            <h2>새 글 작성</h2>
+            <form id="postForm">
+                <input type="text" id="bookTitle" placeholder="책 제목" required>
+                <textarea id="postContent" placeholder="책 내용을 공유해주세요..." required></textarea>
+                <input type="file" id="postImage" accept="image/*">
+                <button type="submit" class="btn-primary">게시하기</button>
+            </form>
+        </div>
+
+        <div class="feed-container">
+            <h2>독서 피드</h2>
+            <div id="postsContainer"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

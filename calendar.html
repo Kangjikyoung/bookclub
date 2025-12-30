@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시인과 OB - 달력</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">📚 시인과 OB</h1>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">피드</a>
+                <a href="calendar.html" class="nav-link active">달력</a>
+                <a href="#" class="nav-link" id="logoutBtn">로그아웃</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <button id="prevMonth" class="btn-calendar">&lt;</button>
+                <h2 id="currentMonth"></h2>
+                <button id="nextMonth" class="btn-calendar">&gt;</button>
+            </div>
+            <table class="calendar-table">
+                <thead>
+                    <tr>
+                        <th>일</th>
+                        <th>월</th>
+                        <th>화</th>
+                        <th>수</th>
+                        <th>목</th>
+                        <th>금</th>
+                        <th>토</th>
+                    </tr>
+                </thead>
+                <tbody id="calendarBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="calendar.js"></script>
+</body>
+</html>
